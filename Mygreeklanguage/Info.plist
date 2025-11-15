@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Нам нужен доступ к распознаванию речи для упражнений</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Нам нужен доступ к микрофону для распознавания вашей речи</string>
+	<key>CFBundleDisplayName</key>
+	<string>Mygreeklanguage</string>
+	<key>CFBundleExecutable</key>
+	<string>Mygreeklanguage</string>
+	<key>CFBundleIdentifier</key>
+	<string>Me.Mygreeklanguage</string>
+	<key>CFBundleName</key>
+	<string>Mygreeklanguage</string>
+	<key>CFBundleShortVersionString</key>
+	<string>=1.0</string>
+	<key>CFBundleVersion</key>
+	<string>=1</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>GentiumBookPlus-Regular.ttf</string>
+		<string>GentiumBookPlus-Italic.ttf</string>
+		<string>GentiumBookPlus-BoldItalic.ttf</string>
+		<string>GentiumBookPlus-Bold.ttf</string>
+		<string>UbuntuCondensed-Regular.ttf</string>
+		<string>Spectral-Bold.ttf</string>
+		<string>Spectral-Medium.ttf</string>
+		<string>Spectral-Regular.ttf</string>
+		<string>Merriweather_24pt_SemiCondensed-Light.ttf</string>
+		<string>Merriweather_24pt_SemiCondensed-Regular.ttf</string>
+		<string>Merriweather_24pt_SemiCondensed-Black.ttf</string>
+		<string>PlayfairDisplay-Medium.ttf</string>
+		<string>trajanpro_bold.otf</string>
+		<string>PlayfairDisplay-Regular.ttf</string>
+		<string>Cinzel-VariableFont_wght.ttf</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleDarkContent</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>

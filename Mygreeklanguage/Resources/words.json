@@ -1,0 +1,147 @@
+[
+    {
+        "id": "43f51b5b-3e61-428d-b733-7c8b9f76cb05",
+        "greek": "Καλημέρα",
+        "translation": "Доброе утро",
+        "transcription": "/ka.liˈme.ra/",
+        "definitionRus": "Приветствие утром",
+        "definitionGr": "Χαιρετισμός το πρωί",
+        "examples": [
+            "Καλημέρα σας! Τι κάνετε;",
+            "- Γεια σας! - Καλημέρα!",
+            "Σας λέω καλημέρα από την ξαδέλφη μας."
+        ],
+        "imageName": null,
+        "systemImageName": "person.fill",
+        "imageData": null,
+        "isFavorite": false,
+        "isUserWord": false
+    },
+    {
+        "id": "2cb866d2-cb56-4501-a28a-c2f1213c8141",
+        "greek": "Ευχαριστώ",
+        "translation": "Спасибо",
+        "transcription": "/ef.χa.riˈsto/",
+        "definitionRus": "слово благодарности",
+        "definitionGr": "λέξη ευγνωμοσύνης",
+        "examples": [
+            "Ευχαριστώ για τη βοήθεια!",
+            "- Τίποτα! - Ευχαριστώ και πάλι."
+        ],
+        "imageName": null,
+        "systemImageName": "person.fill",
+        "imageData": null,
+        "isFavorite": false,
+        "isUserWord": false
+    },
+    {
+        "id": "489de46b-e0dd-42c5-9c86-eefe7aaa4081",
+        "greek": "Άνθρωπος",
+        "translation": "Человек",
+        "transcription": "/'an.θro.pos/",
+        "definitionRus": "Ходит прямо, мыслит, говорит и воспроизводит результаты своего труда.",
+        "definitionGr": "Περπατά όρθιος, σκέφτεται, μιλάει και αναπαράγει τα αποτελέσματα της δουλειάς του",
+        "examples": [
+            "Ο άνθρωπος χρειάζεται αγάπη.",
+            "Πολλοί άνθρωποι πήγαν στην πλατεία.",
+            "Πήγα στο γραφείο και δεν υπάρχει άνθρωπος."
+        ],
+        "imageName": null,
+        "systemImageName": "person.fill",
+        "imageData": null,
+        "isFavorite": false,
+        "isUserWord": false
+    },
+    {
+        "id": "04bf1467-3cef-4870-b1f7-1ba67eed4b80",
+        "greek": "Αθήνα",
+        "translation": "Афины",
+        "transcription": "/a'θi.na/",
+        "definitionRus": "Афины — столица Греции.",
+        "definitionGr": "Η Αθήνα είναι η πρωτεύουσα της Ελλάδας",
+        "examples": [
+            "Μένω στην Αθήνα.",
+            "Πηγαίνω στην Αθήνα κάθε καλοκαίρι.",
+            "Σας λέω καλημέρα από την ξαδέλφη μας."
+        ],
+        "imageName": null,
+        "systemImageName": "person.fill",
+        "imageData": null,
+        "isFavorite": false,
+        "isUserWord": false
+    },
+    {
+        "id": "6854cba3-bb7c-4bf7-81ad-920c72ea9aa0",
+        "greek": "Αγάπη",
+        "translation": "Любовь",
+        "transcription": "/a.'γa.pi/",
+        "definitionRus": "Сильное влечение к чему-то или кому-то.",
+        "definitionGr": "Δυνατή έλξη για κάτι ή κάποιον",
+        "examples": [
+            "Μένω στην Αθήνα.",
+            "Πηγαίνω στην Αθήνα κάθε καλοκαίρι.",
+            "Σας λέω καλημέρα από την ξαδέλφη μας."
+        ],
+        "imageName": null,
+        "systemImageName": "heart.fill",
+        "imageData": null,
+        "isFavorite": false,
+        "isUserWord": false
+    },
+    {
+        "id": "0e135ddb-a79c-40bb-9421-042625869e81",
+        "greek": "Και",
+        "translation": "И",
+        "transcription": "/ke/",
+        "definitionRus": "Союз, который соединяет слова или предложения.",
+        "definitionGr": "Σύνδεσμος που ενώνει λέξεις ή προτάσεις.",
+        "examples": [
+            "Έχω μήλα και πορτοκάλια.",
+            "Εγώ και εσύ.",
+            "Και αυτό είναι καλό."
+        ],
+        "imageName": null,
+        "systemImageName": "person.fill",
+        "imageData": null,
+        "isFavorite": false,
+        "isUserWord": false
+    },
+    {
+        "id": "2bae6a9e-8394-46e4-b9ae-e601feb5a163",
+        "greek": "Ναι",
+        "translation": "Да",
+        "transcription": "/ne/",
+        "definitionRus": "Слово, которым выражают согласие.",
+        "definitionGr": "Λέξη που δείχνει συμφωνία.",
+        "examples": [
+            "Ναι, θέλω νερό.",
+            "Ναι, είμαι καλά.",
+            "Ναι, πάμε!"
+        ],
+        "imageName": null,
+        "systemImageName": "person.fill",
+        "imageData": null,
+        "isFavorite": false,
+        "isUserWord": false
+    },
+    {
+        "id": "f79e438e-ccc7-4cf8-b6ff-cb98e474df23",
+        "greek": "Παιδί",
+        "translation": "Ребенок",
+        "transcription": "/peˈði/",
+        "definitionRus": "Человек в раннем возрасте, который растёт и учится.",
+        "definitionGr": "Άτομο σε μικρή ηλικία που μεγαλώνει και μαθαίνει",
+        "examples": [
+            "Το παιδί παίζει.",
+            "Το παιδί είναι στο σπίτι.",
+            "Βλέπω ένα παιδί."
+        ],
+        "imageName": null,
+        "systemImageName": "person.fill",
+        "imageData": null,
+        "isFavorite": false,
+        "isUserWord": false
+    }
+]
+ 
+ 
